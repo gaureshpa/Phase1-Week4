@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+}
+
+header {
+    background-color: rgb(87, 45, 2);
+    display: flex;
+    flex-direction: column;
+    color:white;
+    text-align: center;
+    gap: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+nav a:hover {
+    color: rgb(87, 45, 2);
+    background-color: white;
+    padding: 8px;
+}
+
+nav a.active {
+    color: rgb(87, 45, 2);
+    background-color: white;
+    padding: 8px;
+}
+
+#breadcrumb {
+    margin: 20px 0;
+}
+
+#breadcrumb a {
+    color: rgb(87, 45, 2);
+    text-decoration: none;
+}
+
+#breadcrumb a:hover {
+    text-decoration: underline;
+}

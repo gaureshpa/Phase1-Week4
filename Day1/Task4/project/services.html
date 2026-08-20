@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CR Flamengo</title>
+    <script>
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+        }
+</script>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="navigation">
+        <nav class="primary-navbar">
+            <div class="logo-container"></div>
+
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="services.html">SERVICES</a>
+            </div>
+
+            <div class="hamburger">
+                <button
+                    class="hamburger-btn"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-drawer">
+
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M4 18L20 18" stroke="#000" stroke-width="2"/>
+                        <path d="M4 12L20 12" stroke="#000" stroke-width="2"/>
+                        <path d="M4 6L20 6" stroke="#000" stroke-width="2"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+
+        <nav class="secondary-navbar">
+            <div class="secondary-links">
+                <a href="#">SHOP</a>
+                <a href="team.html">TEAM</a>
+                <a href="blog.html">BLOG</a>
+                <a href="#">HISTORY</a>
+                <a href="#">NEWS</a>
+                <a href="contact.html">CONTACT US</a>
+            </div>
+
+            <div class="theme-toggle">
+                <button class="toggle-button" aria-pressed="false">
+                    CHANGE THEME
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="overlay"></div>
+
+    <aside class="sidebar" id="mobile-drawer">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="#">Shop</a>
+        <a href="#">Fan Member</a>
+        <a href="blog.html">Blog</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="#">FAQ</a>
+
+    </aside>
+
+    <main>
+        <section class="services-hero">
+            <h1>OUR SERVICES</h1>
+            <p>Experience Flamengo beyond match day.</p>
+        </section>
+
+        <section class="services-section">
+            <h2>WHAT WE OFFER</h2>
+
+            <div class="services-controls">
+                <div class="search-container">
+                    <input type="search" name="service-search" class="service-search" id="service-search" placeholder="Search a service">
+                </div>
+
+                <div class="input-group">
+                    <label for="service-category" class="visually-hidden">Filter</label>
+                    <select id="service-category">
+                        <option value="all">All</option>
+                        <option value="Tickets">Tickets</option>
+                        <option value="Membership">Membership</option>
+                        <option value="Stadium">Stadium</option>
+                        <option value="Academy">Academy</option>
+                        <option value="Fan Experience">Fan Experience</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="services-grid" id="services-grid">
+
+            </div>
+
+            <div class="services-loading" id="services-loading" hidden>
+                <div class="service-skeleton"></div>
+                <div class="service-skeleton"></div>
+                <div class="service-skeleton"></div>
+                <div class="service-skeleton"></div>
+                <div class="service-skeleton"></div>
+            </div>
+
+            <div class="services-error" id="services-error" hidden>
+                <p>Sorry. We couldn't load the service</p>
+                <button id="services-retry" type="button">Retry</button>
+            </div>
+
+            <p class="services-empty" id="services-empty" hidden>No services match your search.</p>
+
+        </section>
+
+        <section class="pricing-section">
+            <h2>MEMBERSHIP PLANS</h2>
+
+            <div class="table-container">
+
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th>Features</th>
+                            <th>Basic</th>
+                            <th class="recommended">Premium</th>
+                            <th>Elite</th>
+                        </tr>
+                    </thead>
+
+                    <tr>
+                        <td>Monthly Fee</td>
+                        <td>$2.99</td>
+                        <td class="recommended">$6.99</td>
+                        <td>$14.99</td>
+                    </tr>
+
+                    <tr>
+                        <td>Priority Ticket</td>
+                        <td>Yes</td>
+                        <td class="recommended">Yes</td>
+                        <td>Yes</td>
+                    </tr>
+
+                    <tr>
+                        <td>Merch Discount</td>
+                        <td>5%</td>
+                        <td class="recommended">15%</td>
+                        <td>20%</td>
+                    </tr>
+
+                    <tr>
+                        <td>Stadium Tour</td>
+                        <td>No</td>
+                        <td class="recommended">Yes</td>
+                        <td>yes</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>JOIN THE FLAMENGO FAMILY</h2>
+
+            <p>Become an official Flamengo member today and enjoy exclusive benefits, unforgettable matchday experiences,
+                and priority access to everything the club has to offer.
+            </p>
+
+            <a href="#" class="cta-btn">Become a Member</a>
+        </section>
+
+        <section class="faq-section">
+            <h2>FREQUENTLY ASKED QUESTIONS</h2>
+
+            <div class="faq-accordion">
+
+                <div class="faq-item">
+                    <h3>
+                        <button class="accordion-button">
+                            How can I purchase Flamengo match tickets?
+                        </button>
+                    </h3>
+
+                    <div class="accordion-answer" hidden>
+                        <p>
+                            Members can purchase match tickets through our digital
+                            booking service. Premium and Elite members receive
+                            priority access to selected matches.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="faq-item">
+                    <h3>
+                        <button class="accordion-button">
+                            What is the Match Photo Finder?
+                        </button>
+                    </h3>
+
+                    <div class="accordion-answer" hidden>
+                        <p>
+                            Match Photo Finder allows fans to upload a photo and
+                            search for images captured by our matchday photographers.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="faq-item">
+                    <h3>
+                        <button class="accordion-button">
+                            What benefits do Flamengo members receive?
+                        </button>
+                    </h3>
+
+                    <div class="accordion-answer" hidden>
+                        <p>
+                            Membership benefits include priority ticket access,
+                            merchandise discounts, stadium tour access, and other
+                            exclusive fan experiences depending on your membership
+                            plan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <button id="back-to-top">
+        ↑
+    </button>
+
+    <footer>
+        <p>&copy; CR Flamengo 2026</p>
+    </footer>
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

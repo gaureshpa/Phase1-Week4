@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flamengo News</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navigation">
+        <nav class="primary-navbar">
+            <div class="logo-container"></div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="blog-feed" id="blog-feed">
+            <article class="blog-article">
+                <h1>Flamengo secures a draw in the league.</h1>
+                <p class="date"> Published: 03 August 2026</p>
+                <p>
+                    Flamengo drew 1-1 with Internacional on Wednesday night (29), at 19:30 pm, at Beira-Rio, for the 21st round of the 
+                    Brazilian Championship. The team from Rio Grande do Sul took the lead with Vitinho, but Samuel Lino equalized in the final stage. 
+                    With the result, Flamengo reached 39 points in the national competition.
+                </p>
+            </article>
+
+            <article class="blog-article">
+                <h1>Bruno Henrique a doubt for Libertadores.</h1>
+                <p class="date"> Published: 13 August 2026</p>
+                <p>
+                    Bruno Henrique will be re-evaluated by Flamengo in the coming days to determine whether he can face Cruzeiro in the 
+                    Libertadores last 16 second leg at the Maracanã. For now it is unclear whether he will be available for Wednesday at 21:30 Brasília time. 
+                    There remains hope he could feature. He continued to feel strong pain during the day and is expected to miss the Mirassol match on Sunday at 18:30 Brasília time.
+                </p>
+            </article>
+        </div>
+
+        <div class="add-article">
+            <input type="text" id="articleTitle" placeholder="Title">
+            <textarea id="articleContent" placeholder="Article Content"></textarea>
+            <button id="article-btn">Add Article</button>
+        </div>
+
+        <div id="chart-container">
+            <canvas id="myChart"></canvas>
+        </div>
+    </main>
+
+    <div id="dom-log">
+        <strong>DOM Changes</strong>
+    </div>
+
+    <footer>
+        <p>&copy; CR Flamengo 2026</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section id="requestAnimationFrame">
+        <h1>requestAnimationFrame Count Up</h1>
+
+        <div id="countDisplay">0</div>
+        <button id="startCount">Start Count</button>
+    </section>
+
+    <section id="uploadProgress">
+        <h1>Upload progress</h1>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <p id="progressText">0%</p>
+
+        <button id="startUpload">Start Upload</button>
+    </section>
+
+    <section id="willChange">
+        <h1>will-change</h1>
+
+        <div id="willChangeBox">will-change</div>
+        <button id="startWillChange">Start Animation</button>
+    </section>
+
+    <section id="boxDemo">
+        <h1>left/top vs transform</h1>
+        
+        <div class="demo-area">
+            <div id="leftBox" class="demo-box left-box">
+                left/top
+            </div>
+
+            <div id="transformBox" class="demo-box transform-box">
+                transform
+            </div>
+        </div>
+
+        <button id="startComparison">Start Box Comparison</button>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
