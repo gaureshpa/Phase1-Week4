@@ -1,0 +1,165 @@
+.navigation {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.primary-navbar {
+    background-color: var(--primary);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.logo-container {
+    padding: 10px;
+    background: url("../images/Flamengo.png") no-repeat center;
+    background-size: contain;
+    width: 70px;
+    min-height: 10vh;
+}
+
+.nav-links {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.hamburger {
+    display: none;
+}
+
+.hamburger-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 250px;
+    height: 100vh;
+    background: #111;
+    transition: left .3s ease;
+    z-index: 1001;
+    padding-top: 40px;
+}
+
+.sidebar.open {
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 24px;
+}
+
+.sidebar.open a {
+    text-decoration: none;
+    color: white;
+    margin-inline-start: 12px;
+}
+
+.sidebar.open a:hover {
+    color: var(--primary);
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+    z-index: 1000;
+}
+
+.overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.secondary-navbar {
+    background: #000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.secondary-links {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 0 1rem;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: large;
+    font-weight: 900;
+}
+
+.secondary-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+.secondary-links a:hover {
+    color: var(--primary);
+    transition: 0.5s;
+}
+
+.theme-toggle {
+    display: flex;
+    align-items:center;
+    justify-content: end;
+}
+
+.toggle-button {
+    display: inline-block;
+    padding: 8%;
+    background: var(--primary);
+    color:#fff;
+    text-decoration: none;
+    border-radius: 16px;
+    margin: 12px;
+    font-weight: medium;
+}
+
+.toggle-button:hover {
+    background-color: #fff;
+    color:#000;
+}
+
+img {
+    width: 100%;
+    object-fit: contain;
+}
+
+select {
+    appearance: none;
+    background-image: none;
+    flex: 1;
+    border: 2px solid #ffffff;
+    padding: 10px;
+    transition: 0.4s;
+}
+
+option {
+    background: var(--white);
+    font-size: 16px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
