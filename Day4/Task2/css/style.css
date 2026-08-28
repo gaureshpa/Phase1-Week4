@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 30px;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+#counter {
+    font-size: 60px;
+    margin: 30px;
+}
+
+canvas {
+    display: block;
+    margin: 20px auto;
+    background: black;
+}
+
+button {
+    padding: 10px 20px;
+}
+

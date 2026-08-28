@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+    background: #f1dfc3;
+}
+
+.chart-container {
+    width: 950px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #56331e;
+}
+
+.canvas-wrapper {
+    position: relative;
+    width: 100%;
+    overflow-x: auto;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+    background: white;
+}
+
+.tooltip {
+    position: absolute;
+    display: none;
+    padding: 12px;
+    background: rgb(58, 58, 58);
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    pointer-events: none;
+    white-space: nowrap;
+    z-index: 10;
+    transform: translateX(-50%);
+}
+
+#exportBtn {
+    margin-top: 25px;
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #56331e;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}

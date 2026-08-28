@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://jsonplaceholder.typicode.com">
+    <title>CR Flamengo</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="navigation">
+        <nav class="primary-navbar">
+            <div class="logo-container"></div>
+
+            <div class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="services.html">SERVICES</a>
+            </div>
+
+            <div class="hamburger">
+                <button
+                    class="hamburger-btn"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-drawer">
+
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M4 18L20 18" stroke="#000" stroke-width="2"/>
+                        <path d="M4 12L20 12" stroke="#000" stroke-width="2"/>
+                        <path d="M4 6L20 6" stroke="#000" stroke-width="2"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+
+
+        <nav class="secondary-navbar">
+            <div class="secondary-links">
+                <a href="#">SHOP</a>
+                <a href="team.html">TEAM</a>
+                <a href="blog.html">BLOG</a>
+                <a href="#">HISTORY</a>
+                <a href="#">NEWS</a>
+                <a href="contact.html">CONTACT US</a>
+            </div>
+
+            <div class="theme-toggle">
+                <button class="toggle-button" aria-pressed="false">
+                    CHANGE THEME
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="overlay"></div>
+
+    <aside class="sidebar" id="mobile-drawer">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="#">Shop</a>
+        <a href="#">Fan Member</a>
+        <a href="blog.html">Blog</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="#">FAQ</a>
+
+    </aside>
+
+    <main>
+
+        <input type="radio" name="department" id="all" checked>
+        <input type="radio" name="department" id="coaching">
+        <input type="radio" name="department" id="players">
+        <input type="radio" name="department" id="medical">
+        <input type="radio" name="department" id="management">
+
+        <section class="dept-filter">
+            <label for="all" class="filter-btn">All</label>
+            <label for="coaching" class="filter-btn">Coaching</label>
+            <label for="players" class="filter-btn">Players</label>
+            <label for="medical" class="filter-btn">Medical</label>
+            <label for="management" class="filter-btn">Management</label>
+        </section>
+
+        <section class="team-grid" id="team-grid" hidden></section>
+
+        <div class="team-loading" id="team-loading" hidden>
+            <div class="team-skeleton"></div>
+            <div class="team-skeleton"></div>
+            <div class="team-skeleton"></div>
+            <div class="team-skeleton"></div>
+            <div class="team-skeleton"></div>
+        </div>
+
+        <div class="team-error" id="team-error" hidden>
+            <p>Unavailable</p>
+
+            <button id="team-retry" type="button">Retry</button>
+        </div>
+    </main>
+
+    <button id="back-to-top">
+        ↑
+    </button>
+
+    <footer>
+        <p>&copy; CR Flamengo 2026</p>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+jspm_packages/
+web_modules/
+
+# Jest Testing Framework
+coverage/
+*.lcov
+.jest/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.pem
+
+# Production & Build Outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Optional: TypeScript outputs (if using TS with Jest/JS)
+# *.js.map
+# *.d.ts
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+
+# System Files
+.DS_Store
+Thumbs.db

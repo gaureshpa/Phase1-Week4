@@ -1,0 +1,13 @@
+body {
+    padding: 30px;
+}
+
+button {
+    padding: 12px;
+    margin-right: 12px;
+}
+
+#container {
+    display: none;
+}
+

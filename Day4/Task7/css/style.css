@@ -1,0 +1,39 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 32px;
+}
+
+.input-container {
+    padding: 24px;
+    display: flex;
+    gap: 28px;
+}
+
+input {
+    width: 250px;
+    height: 30px;
+    border-radius: 99px;
+    border: 1px solid gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+input::placeholder {
+    text-align: center;
+
+}
+
+input:focus {
+    border: 3px solid black;
+}
+
+#preview {
+    padding: 24px;
+    font-size: 20px;
+    font-weight: bold;
+}
